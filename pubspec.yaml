@@ -1,0 +1,43 @@
+name: finance_tracker_app
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.14.3
+
+dependencies:
+  flutter:
+    sdk: flutter
+  material_ui: ^1.1.0
+  get: any
+  sqflite: any
+  path: any
+  intl: any
+  fl_chart: any
+  shared_preferences: any
+
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_launcher_icons: ^0.14.3
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - lib/assets/icon/
+
+flutter_launcher_icons:
+  android: true
+  ios: false
+  web:
+    generate: true
+    image_path: "lib/assets/icon/images.png"
+  image_path: "lib/assets/icon/images.png"
+  adaptive_icon_background: "#0F766E"
+  adaptive_icon_foreground: "lib/assets/icon/images.png"
